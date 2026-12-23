@@ -74,7 +74,8 @@
      "name": "IMAGE",
      "type": "IMAGE",
      "links": [
-      218
+      218,
+      229
      ]
     },
     {
@@ -90,54 +91,6 @@
    "widgets_values_named": {
     "image": "transparent_rgb_gaming_mouse.png",
     "upload": "image"
-   }
-  },
-  {
-   "id": 115,
-   "type": "ResolutionSelector",
-   "pos": [
-    -1110,
-    5120
-   ],
-   "size": [
-    270,
-    170
-   ],
-   "flags": {},
-   "order": 1,
-   "mode": 0,
-   "showAdvanced": false,
-   "properties": {
-    "Node name for S&R": "ResolutionSelector",
-    "cnr_id": "comfy-core",
-    "ver": "0.33.0"
-   },
-   "inputs": [],
-   "outputs": [
-    {
-     "name": "width",
-     "type": "INT",
-     "links": [
-      219
-     ]
-    },
-    {
-     "name": "height",
-     "type": "INT",
-     "links": [
-      220
-     ]
-    }
-   ],
-   "widgets_values": [
-    "1:1 (Square)",
-    0.6,
-    32
-   ],
-   "widgets_values_named": {
-    "aspect_ratio": "1:1 (Square)",
-    "megapixels": 0.4,
-    "multiple": 32
    }
   },
   {
@@ -383,7 +336,7 @@
     {
      "name": "image",
      "type": "IMAGE",
-     "link": null
+     "link": 229
     }
    ],
    "outputs": [
@@ -436,12 +389,16 @@
     {
      "name": "width",
      "type": "INT",
-     "links": null
+     "links": [
+      219
+     ]
     },
     {
      "name": "height",
      "type": "INT",
-     "links": null
+     "links": [
+      220
+     ]
     },
     {
      "name": "batch_size",
@@ -502,7 +459,7 @@
   ],
   [
    219,
-   115,
+   120,
    0,
    105,
    2,
@@ -510,11 +467,19 @@
   ],
   [
    220,
-   115,
+   120,
    1,
    105,
    3,
    "INT"
+  ],
+  [
+   229,
+   114,
+   0,
+   119,
+   0,
+   "IMAGE"
   ]
  ],
  "groups": [
