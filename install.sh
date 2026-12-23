@@ -28,6 +28,9 @@ echo "2 of 3: the model files. This takes a few minutes"
 get() {   # folder, address. Downloads to a .part file first, so a half file never looks finished.
   f="$M/$1/$(basename "$2")"; mkdir -p "$M/$1"
   if [ -s "$f" ]; then echo "  have  $(basename "$f")"; return; fi
+  for i in $(seq 20); do   # slower than 5 MB a second for 20 seconds: reconnect and carry on from there
+    curl -sfL -C - --connect-timeout 20 --speed-limit 5000000 --speed-time 20 -o "$f.part" "$2" && break; sleep 2
+  done
   wget -q -c -O "$f.part" "$2" && mv "$f.part" "$f" && echo "  done  $(basename "$f")" || echo "  FAILED $(basename "$f")"
 }
 while read -r folder url; do [ -n "$url" ] && get "$folder" "$url" & done < "$T/$W/models.txt"
