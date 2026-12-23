@@ -92,12 +92,12 @@
    "title": "5. Shape",
    "widgets_values": [
     "9:16 (Portrait Widescreen)",
-    0.6,
+    0.9,
     32
    ],
    "widgets_values_named": {
     "aspect_ratio": "9:16 (Portrait Widescreen)",
-    "megapixels": 0.6,
+    "megapixels": 0.9,
     "multiple": 32
    },
    "color": "#322",
@@ -1032,10 +1032,10 @@
    ],
    "title": "3. Describe the new scene",
    "widgets_values": [
-    "One continuous shot, no cuts. The woman from <Picture 1>, wearing the outfit from <Picture 2>, sits at a small table outside a sunny seaside cafe in the morning. Bright daylight, blue sea and white boats behind her. She lifts a white coffee cup, takes a sip, puts it down, looks at the camera, smiles and says in a soft English accent: \"Same me. Brand new place.\" A light sea breeze moves her hair. The camera slowly drifts to the right. Sound: her voice close and clear, gulls, gentle waves, quiet cafe chatter."
+    "One continuous shot, no cuts. The woman from <Picture 1>, wearing the outfit from <Picture 2>, sits at a small table outside a seaside cafe in the early morning. Soft natural light, true-to-life colours, calm blue sea and white boats behind her. She lifts a white coffee cup, takes a sip, puts it down, looks at the camera, smiles and says in a soft English accent: \"Same me. Brand new place.\" A light sea breeze moves her hair. The camera slowly drifts to the right. Sound: her voice close and clear, gulls, gentle waves, quiet cafe chatter."
    ],
    "widgets_values_named": {
-    "value": "One continuous shot, no cuts. The woman from <Picture 1>, wearing the outfit from <Picture 2>, sits at a small table outside a sunny seaside cafe in the morning. Bright daylight, blue sea and white boats behind her. She lifts a white coffee cup, takes a sip, puts it down, looks at the camera, smiles and says in a soft English accent: \"Same me. Brand new place.\" A light sea breeze moves her hair. The camera slowly drifts to the right. Sound: her voice close and clear, gulls, gentle waves, quiet cafe chatter."
+    "value": "One continuous shot, no cuts. The woman from <Picture 1>, wearing the outfit from <Picture 2>, sits at a small table outside a seaside cafe in the early morning. Soft natural light, true-to-life colours, calm blue sea and white boats behind her. She lifts a white coffee cup, takes a sip, puts it down, looks at the camera, smiles and says in a soft English accent: \"Same me. Brand new place.\" A light sea breeze moves her hair. The camera slowly drifts to the right. Sound: her voice close and clear, gulls, gentle waves, quiet cafe chatter."
    },
    "color": "#322",
    "bgcolor": "#533"
@@ -1272,11 +1272,11 @@
    ],
    "title": "Int (Lightning LoRA)",
    "widgets_values": [
-    4,
+    8,
     "fixed"
    ],
    "widgets_values_named": {
-    "value": 4,
+    "value": 8,
     "control_after_generate": "fixed"
    }
   },
@@ -1323,11 +1323,11 @@
     }
    ],
    "widgets_values": [
-    "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+    "minimax_h3_ref2v_turbo_8step_v1.1_768p_comfyui_bf16.safetensors",
     1
    ],
    "widgets_values_named": {
-    "lora_name": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+    "lora_name": "minimax_h3_ref2v_turbo_8step_v1.1_768p_comfyui_bf16.safetensors",
     "strength_model": 1
    }
   },
