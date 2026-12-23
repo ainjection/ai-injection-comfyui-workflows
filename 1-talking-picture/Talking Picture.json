@@ -47,7 +47,8 @@
     "format": "auto",
     "format.codec": "auto",
     "codec": "auto"
-   }
+   },
+   "title": "Your finished video"
   },
   {
    "id": 114,
@@ -91,7 +92,8 @@
    "widgets_values_named": {
     "image": "my-picture.png",
     "upload": "image"
-   }
+   },
+   "title": "Your picture"
   },
   {
    "id": 105,
@@ -426,7 +428,7 @@
    "title": "Start here",
    "properties": {},
    "widgets_values": [
-    "# Start here: picture to talking video\n\n1. **Load Image**: choose your picture.\n2. **Image to Video** box: change the words. Call your picture `<Picture 1>`. Put speech in \"quotes\" and say the accent.\n3. **duration**: 5 seconds for a test, 15 is the most.\n4. Press **Run**.\n\nThe video comes out the same shape as your picture.\n\nOnly use pictures of yourself, of people who said yes, or of people made with AI.\n\nSet up by AI Injection from the official ComfyUI MiniMax H3 template (MIT licence)."
+    "# Start here: picture to talking video\n\n1. **Your picture**: choose your picture.\n2. **Image to Video** box: change the words. Call your picture `<Picture 1>`. Put speech in \"quotes\" and say the accent.\n3. **duration**: 5 seconds for a test, 15 is the most.\n4. Press **Run**.\n\nThe video comes out the same shape as your picture.\n\nOnly use pictures of yourself, of people who said yes, or of people made with AI.\n\nSet up by AI Injection from the official ComfyUI MiniMax H3 template (MIT licence)."
    ],
    "color": "#223",
    "bgcolor": "#335"

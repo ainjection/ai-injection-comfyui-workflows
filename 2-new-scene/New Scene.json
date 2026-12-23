@@ -8,12 +8,12 @@
    "id": 92,
    "type": "SaveVideo",
    "pos": [
-    3820,
-    5230
+    -2140,
+    5560
    ],
    "size": [
-    1340,
-    860
+    590,
+    1100
    ],
    "flags": {},
    "order": 40,
@@ -47,7 +47,8 @@
     "format": "auto",
     "format.codec": "auto",
     "codec": "auto"
-   }
+   },
+   "title": "Your finished video"
   },
   {
    "id": 115,
@@ -88,7 +89,7 @@
      ]
     }
    ],
-   "title": "Resolution Selector (Size)",
+   "title": "5. Shape",
    "widgets_values": [
     "9:16 (Portrait Widescreen)",
     0.6,
@@ -783,7 +784,7 @@
      ]
     }
    ],
-   "title": "Float (Duration)",
+   "title": "4. Seconds",
    "widgets_values": [
     5
    ],
@@ -997,7 +998,8 @@
    "widgets_values_named": {
     "image": "my-face.png",
     "upload": "image"
-   }
+   },
+   "title": "1. Face picture"
   },
   {
    "id": 138,
@@ -1028,7 +1030,7 @@
      ]
     }
    ],
-   "title": "Input Text (Prompt)",
+   "title": "3. Describe the new scene",
    "widgets_values": [
     "One continuous shot, no cuts. The woman from <Picture 1>, wearing the outfit from <Picture 2>, sits at a small table outside a sunny seaside cafe in the morning. Bright daylight, blue sea and white boats behind her. She lifts a white coffee cup, takes a sip, puts it down, looks at the camera, smiles and says in a soft English accent: \"Same me. Brand new place.\" A light sea breeze moves her hair. The camera slowly drifts to the right. Sound: her voice close and clear, gulls, gentle waves, quiet cafe chatter."
    ],
@@ -1079,7 +1081,8 @@
    "widgets_values_named": {
     "image": "my-outfit.png",
     "upload": "image"
-   }
+   },
+   "title": "2. Outfit picture"
   },
   {
    "id": 141,
@@ -2121,7 +2124,7 @@
    "title": "Start here",
    "properties": {},
    "widgets_values": [
-    "# Start here: your character in a new scene\n\n1. **Picture boxes**: first the face, then the full outfit.\n2. **Input Text (Prompt)**: describe the NEW scene. Call the pictures `<Picture 1>` and `<Picture 2>`. Put speech in \"quotes\" and say the accent.\n3. **Float (Duration)**: 5 seconds for a test, 15 is the most.\n4. **Resolution Selector**: pick the shape. 9:16 is for TikTok and Reels.\n5. Press **Run**.\n\nOnly use pictures of yourself, of people who said yes, or of people made with AI.\n\nSet up by AI Injection from the official ComfyUI MiniMax H3 template (MIT licence)."
+    "# Start here: your character in a new scene\n\n1. **Picture boxes**: first the face, then the full outfit.\n2. **Describe the new scene**: write the NEW scene. Call the pictures `<Picture 1>` and `<Picture 2>`. Put speech in \"quotes\" and say the accent.\n3. **Seconds**: 5 seconds for a test, 15 is the most.\n4. **Shape**: 9:16 is for TikTok and Reels.\n5. Press **Run**. Your video appears in the box under this note.\n\nOnly use pictures of yourself, of people who said yes, or of people made with AI.\n\nSet up by AI Injection from the official ComfyUI MiniMax H3 template (MIT licence)."
    ],
    "color": "#223",
    "bgcolor": "#335"
