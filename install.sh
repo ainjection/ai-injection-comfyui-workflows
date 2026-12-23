@@ -23,6 +23,11 @@ if [ -f "$T/$W/nodes.txt" ]; then
     [ ! -f "$d/requirements.txt" ] || "${PY:-python3}" -m pip install -q -r "$d/requirements.txt" || { echo "Could not set up $(basename "$url")"; exit 1; }
   done < "$T/$W/nodes.txt"
 fi
+if [ -f "$T/$W/code.txt" ]; then   # this workflow needs a test version of ComfyUI (pinned). Fine on a pod you delete afterwards.
+  echo "  switching this pod to the ComfyUI version this workflow needs"
+  wget -q -O "$T/c.tgz" "$(head -1 "$T/$W/code.txt" | tr -d '\r')" && tar xzf "$T/c.tgz" -C "$C" --strip-components=1 || { echo "Could not download that ComfyUI version. Run this again."; exit 1; }
+  "${PY:-python3}" -m pip install -q -r "$C/requirements.txt" || { echo "Could not set up that ComfyUI version. Run this again."; exit 1; }
+fi
 
 echo "2 of 3: the model files. This takes a few minutes"
 get() {   # folder, address. Downloads to a .part file first, so a half file never looks finished.

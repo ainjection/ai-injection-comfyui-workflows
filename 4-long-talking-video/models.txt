@@ -1,0 +1,6 @@
+diffusion_models https://huggingface.co/Comfy-Org/LongCat-Video-Avatar/resolve/main/diffusion_models/longcat-avatar-1.6_int8_convrot.safetensors
+loras https://huggingface.co/Comfy-Org/LongCat-Video-Avatar/resolve/main/loras/longcat-avatar-1.6_dmd_lora_rank128_bf16.safetensors
+loras https://huggingface.co/Comfy-Org/LongCat-Video-Avatar/resolve/main/loras/longcat-avatar-1.6_opsd_lora_rank128_bf16.safetensors
+text_encoders https://huggingface.co/Comfy-Org/LongCat-Video-Avatar/resolve/main/text_encoders/umt5_xxl_int8_convrot.safetensors
+vae https://huggingface.co/Comfy-Org/LongCat-Video-Avatar/resolve/main/vae/wan_2.1_vae.safetensors
+audio_encoders https://huggingface.co/Comfy-Org/LongCat-Video-Avatar/resolve/main/audio_encoders/whisper_large_v3_encoder_fp16.safetensors
