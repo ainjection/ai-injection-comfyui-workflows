@@ -15,6 +15,8 @@ echo "1 of 3: the workflow"
 mkdir -p "$C/user/default/workflows"
 cp "$T/$W/"*.json "$C/user/default/workflows/" || exit 1
 P=$(pgrep -f 'main.py' | head -1); PY=$(tr '\0' '\n' < /proc/$P/cmdline 2>/dev/null | head -1)
+# ComfyUI's own Python: look its name up on ComfyUI's path, not the terminal's
+PY=$(PATH="$(tr '\0' '\n' < /proc/$P/environ 2>/dev/null | sed -n 's/^PATH=//p'):$PATH" command -v "${PY:-python3}" || echo python3)
 if [ -f "$T/$W/nodes.txt" ]; then
   while read -r url; do
     [ -n "$url" ] || continue
