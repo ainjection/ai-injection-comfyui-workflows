@@ -43,7 +43,7 @@
     "auto"
    ],
    "widgets_values_named": {
-    "filename_prefix": "video/MiniMax_H3",
+    "filename_prefix": "video/talking-picture",
     "format": "auto",
     "format.codec": "auto",
     "codec": "auto"
@@ -89,7 +89,7 @@
     "image"
    ],
    "widgets_values_named": {
-    "image": "transparent_rgb_gaming_mouse.png",
+    "image": "my-picture.png",
     "upload": "image"
    }
   },
@@ -259,16 +259,16 @@
     false
    ],
    "widgets_values_named": {
-    "prompt": "Editorial tech product film. The transparent gaming mouse from <Picture 1> in its original scene: a pitch-black studio void with a dark, subtle reflective surface, lit by dramatic duotone vibrant blue and warm neon orange rim lighting, deep soft shadow falloff into pure black. Monochromatic dark palette with electric blue and amber accents. Material motif: glowing internal metallic micro-components and glossy acrylic refractions. The environment is constant throughout.\nSHOT 1: The scene opens exactly on image 1, the mouse resting confidently on the dark surface; the blue and orange lights slowly pulse brighter, refracting deeply through the transparent acrylic shell as the camera executes a slow, deliberate push-in to reveal the intricate circuitry.\nSHOT 2: Cut to an extreme macro profile of the ridged scroll wheel and layered internal micro-components; the camera glides slowly along the side as a sharp beam of warm orange light sweeps across the metallic textures, contrasting perfectly against the deep blue ambient glow.\nSHOT 3: Cut to a low-angle beauty shot: the mouse levitates weightlessly a few centimeters above the dark reflective surface, rotating in a slow, precise orbit; the duotone lighting flares gently along the glassy transparent edges before fading slowly into a sleek silhouette.\nAudio: deep pulsing sub-bass room tone, sharp tactile mechanical clicks, a sweeping glassy whoosh on cuts, and a rising electronic swell that resolves to near-silence on the final fade. ",
+    "prompt": "Continuous single take, no cuts. The woman from <Picture 1> is in the same dim, cosy bedroom at night, fairy lights glowing and rain on the window. She turns her eyes to the camera, gives a small warm smile and says in a soft English accent: \"I started as one photo. Now I can talk to you.\" She tilts her head slightly and lets out a quiet laugh. Natural blinking, small natural head movement, loose strands of hair move gently. The camera is still. Sound: her voice close and clear, soft rain on the glass, quiet room.",
     "width": 1344,
     "height": 768,
     "value_1": 5,
-    "noise_seed": 42,
+    "noise_seed": 4242,
     "unet_name": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
     "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
     "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors",
     "vae_name_1": "minimax_h3_audio_vae_fp32.safetensors",
-    "value": false,
+    "value": true,
     "lora_name": "minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors",
     "strength_model_1": 1,
     "value_2": 8,
@@ -355,7 +355,7 @@
    ],
    "widgets_values_named": {
     "upscale_method": "nearest-exact",
-    "megapixels": 0.9,
+    "megapixels": 0.6,
     "resolution_steps": 32
    }
   },
