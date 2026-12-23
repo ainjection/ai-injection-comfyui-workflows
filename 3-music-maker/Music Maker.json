@@ -625,11 +625,11 @@
     "secondTabWidth": 65
    },
    "widgets_values": [
-    7,
+    99,
     "fixed"
    ],
    "widgets_values_named": {
-    "value": 7,
+    "value": 99,
     "control_after_generate": "fixed"
    }
   },
