@@ -7,6 +7,7 @@ RAW=${RAW:-https://codeload.github.com/ainjection/ai-injection-comfyui-workflows
 C=/workspace/runpod-slim/ComfyUI
 M=$C/models
 [ -d "$C/custom_nodes" ] || { echo "ComfyUI is not ready yet. Open it in your browser first, then run this again."; exit 1; }
+pgrep -f 'main.py' >/dev/null || { echo "ComfyUI is not running on this pod. Give it two minutes and run this again. If you still see this message, delete the pod and start a new one: some machines have a faulty graphics card."; exit 1; }
 T=$(mktemp -d)
 wget -q -O "$T/a.tgz" "$RAW" && tar xzf "$T/a.tgz" -C "$T" --strip-components=1 || { echo "Could not download the workflows from GitHub. Run this again."; exit 1; }
 [ -n "$W" ] && [ -f "$T/$W/models.txt" ] || { echo "Pick a workflow by adding its name at the end. The choices are:"; cd "$T" && ls -d [0-9]*/ | tr -d /; exit 1; }

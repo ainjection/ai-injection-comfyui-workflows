@@ -10,6 +10,7 @@ ComfyUI workflows in two sets: ones for a rented Runpod computer (each installs 
 | `2-new-scene` | A face picture and an outfit picture in, the same person in a brand new scene out |
 | `3-music-maker` | Describe a style and write some words, and it makes a song or background music |
 | `4-long-talking-video` | One picture and one voice recording in, a talking video as long as the recording out |
+| `5-long-take-director` | One long unbroken shot, made in pieces of up to 15 seconds. Redo or approve each piece before you make the next |
 
 ## Install
 
@@ -28,6 +29,9 @@ curl -sL https://raw.githubusercontent.com/ainjection/ai-injection-comfyui-workf
 ```
 ```
 curl -sL https://raw.githubusercontent.com/ainjection/ai-injection-comfyui-workflows/main/install.sh | bash -s 4-long-talking-video
+```
+```
+curl -sL https://raw.githubusercontent.com/ainjection/ai-injection-comfyui-workflows/main/install.sh | bash -s 5-long-take-director
 ```
 
 4. Wait for ALL DONE, refresh ComfyUI, and open the workflow from the Workflows list.
@@ -53,6 +57,7 @@ Download the `.json` file from the `comfy-cloud` folder and drop it onto the pag
 - Workflows 1 and 2 are based on the official MiniMax H3 templates by [Comfy Org](https://github.com/Comfy-Org/workflow_templates) (MIT).
 - Workflow 3 is based on the official [ACE-Step 1.5](https://github.com/ace-step/ACE-Step-1.5) template by Comfy Org. ACE-Step and the template are both MIT.
 - Workflow 4 is based on Kijai's test workflow for [LongCat Video Avatar](https://huggingface.co/Comfy-Org/LongCat-Video-Avatar) (MIT), from ComfyUI pull request 17831. ComfyUI itself is GPL-3.0.
+- Workflow 5 is the example workflow from [PM GOAT Director](https://github.com/promptmastery/ComfyUI-PM-GOAT-Director) by promptmastery (MIT), unchanged. The installer downloads it from its author, along with [H3 Motion Context](https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context) by NikoDemon80 (GPL-3.0) and [MMH3 UltimateUpscale](https://github.com/bbaudio-2025/Comfyui-MMH3-UltimateUpscale) by bbaudio-2025 (MIT).
 - Product Video, Character Studio and Character Swap use MiniMax H3. Acted Voice uses Fish Audio through Comfy Cloud.
 - The installer and our changes are MIT.
 - The models have their own licences. The public MiniMax H3 licence does not cover the UK, EU, USA or South Korea: email api@minimax.io for permission first.
